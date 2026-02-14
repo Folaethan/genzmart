@@ -397,7 +397,26 @@ section.container h2 {
     border: none;
 }
 
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 40px;
+    border-top: 1px solid var(--accent) ;
+    padding-top: 40px;
+}
 
+
+.social-links a img {
+    width: 40px;
+    height: 40px;
+}
+.social-links a i{
+    color: var(--accent);
+    font-size: 40px;
+}
 /* desktop device */
 @media (min-width:768px) {
     .nav-links {
@@ -455,46 +474,10 @@ section.container h2 {
     .newsletter-form {
         flex-direction: row;
     }
+     .social-links {
+        flex-direction: row;
+        justify-content: space-between;
+    }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
