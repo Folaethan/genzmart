@@ -479,8 +479,23 @@ section.container h2 {
         justify-content: space-between;
     }
 }
-.social-links {
-    background-color: orange;
-background: fixed;
+
+  .body {
+  background-color: lightblue;
+}
+
+
+body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+<body style="background-color: lightgreen;">
+
+{
+background-color: red !important;
 }
 
